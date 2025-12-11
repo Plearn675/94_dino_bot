@@ -16,3 +16,6 @@ screenshot.png
 
 # Virtual environments (if you use one)
 venv/
+
+# IDE-specific directories
+.idea/
