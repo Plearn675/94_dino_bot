@@ -1,0 +1,18 @@
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System Files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Temporary Files
+# Ignore any temporary screenshot files used for debugging
+debug_detection_area.png
+screenshot.png
+
+# Virtual environments (if you use one)
+venv/
