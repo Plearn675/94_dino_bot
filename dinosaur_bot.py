@@ -3,7 +3,7 @@ import time
 from PIL import Image
 
 # =================================================================
-# --- 1. CONFIGURATION (Based on YOUR successful calibration) ---
+# --- 1. CONFIGURATION  ---
 # =================================================================
 
 # The region to check for obstacles: (left, top, width, height)
@@ -28,9 +28,6 @@ def is_obstacle_present():
     # 1. Capture the screenshot of the defined region
     # pyautogui relies on PIL (Image) for this.
     screenshot = pyautogui.screenshot(region=DETECTION_REGION)
-
-    # Optional: Uncomment this to save the area being scanned for visual debugging.
-    # screenshot.save("debug_detection_area.png")
 
     # 2. Analyze the pixels
     non_background_pixels = 0
